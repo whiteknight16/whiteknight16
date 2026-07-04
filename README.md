@@ -37,13 +37,6 @@ Currently going deeper on system design and scaling for real-time AI. Happy to t
 
 **AI / real-time:** LLMs · RAG · LangChain · OpenAI · WebRTC · function calling & agent orchestration
 
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=whiteknight16&show_icons=true&theme=dracula&hide_border=true&count_private=true" height="155" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=whiteknight16&layout=compact&langs_count=8&theme=dracula&hide_border=true" height="155" alt="Top Languages" />
-</div>
-
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/harshpandey61/) &nbsp;·&nbsp; [Instagram](https://instagram.com/whiteknight__16)
