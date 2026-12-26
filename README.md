@@ -1,42 +1,31 @@
-<img src="https://user-images.githubusercontent.com/42115530/92640221-9728ca00-f2fa-11ea-8994-c72b26e937de.gif" width="100%" />
+<p>
+  <a href="https://www.knightdeveloper.com"><img src="./banner.svg" alt="Harsh Pandey, also known as Knight Developer" width="100%" /></a>
+</p>
 
-# Harsh Pandey
+Hey, I'm Harsh, a full-stack engineer from India. I like AI that talks, listens and actually gets something done.
 
-Full-stack engineer from India. These days I mostly build conversational AI — AI agents, voice and WebRTC bots, and AI-driven interview systems. On the side I break down how everyday tech actually works under the hood.
-
-<img align="right" alt="coding" width="360px" src="https://media0.giphy.com/media/Ws6T5PN7wHv3cY8xy8/giphy.gif?cid=ecf05e47bgvce3i9v3uedxxdycdvxc7029kxirdjv3tk4mx7&rid=giphy.gif&ct=g">
-
-**What I'm working on**
-
-- AI agents and agentic systems — tool calling, orchestration, memory
-- Real-time voice and WebRTC bots
-- AI-powered interview platforms
-- Full-stack apps with React, Next.js, Node.js, FastAPI and MongoDB
-
-Currently going deeper on system design and scaling for real-time AI. Happy to talk about agents, WebRTC, LLMs, or web dev.
-
-<br clear="right"/>
+Most days I'm deep in agents and voice bots. When I'm not building, I'm usually trying to explain how some everyday piece of tech works, in words that don't need a CS degree.
 
 ## Tech Stack
 
 <p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="42" height="42" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="42" height="42" />
+  <img src="https://skillicons.dev/icons?i=ts,py,react,nextjs,tailwind,nodejs,fastapi,postgres,supabase,redis,docker,gcp&theme=dark" alt="TypeScript, Python, React, Next.js, Tailwind CSS, Node.js, FastAPI, PostgreSQL, Supabase, Redis, Docker, Google Cloud" />
 </p>
 
-**AI / real-time:** LLMs · RAG · LangChain · OpenAI · WebRTC · function calling & agent orchestration
+**AI and real-time:** LLMs · AI agents · RAG · LangChain · LiveKit · WebRTC · speech-to-text
 
-## Connect
+## Things I keep telling people
 
-[LinkedIn](https://www.linkedin.com/in/harshpandey61/) &nbsp;·&nbsp; [Instagram](https://instagram.com/whiteknight__16)
+- An AI agent is just a loop, some tools, and a model choosing what to do next.
+- RAG is mostly a search problem, not an AI problem.
+- There's no best voice model, only the right one for the call.
+
+## Right now
+
+- **Learning:** machine learning from first principles
+- **Thinking about:** why voice bots that shine in a demo fall apart on a real call
+- **Happy to talk about:** agents, voice AI, or the side project you can't stop thinking about
+
+## Find me
+
+[knightdeveloper.com](https://www.knightdeveloper.com) · [LinkedIn](https://www.linkedin.com/in/harshpandey61/) · [Instagram](https://www.instagram.com/knightdeveloper19/)
